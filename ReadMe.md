@@ -67,9 +67,9 @@ Explore more projects in my repositories.
 
 ## 🌐 Connect With Me
 
-- 💼 **Portfolio:** [Visit My Portfolio](https://shivamwaghmare.pythonanywhere.com/)
+- 💼 **Portfolio:** [Visit My Portfolio (https://shivamwaghmare123.github.io/shivam.w_portfolio/)
 - 🐙 **GitHub:** [shivamwaghmare123](https://github.com/shivamwaghmare123)
-- 💼 **LinkedIn:** [Add Your LinkedIn Profile URL]
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/shivam-waghmare-862131324/]
 
 ---
 
