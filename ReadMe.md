@@ -65,15 +65,12 @@ Explore more projects in my repositories.
 
 ---
 
-### 📊 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=shivamwaghmare123&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+## 📊 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamwaghmare123&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivamwaghmare123&show_icons=true&theme=tokyonight)
 
-<img src="https://streak-stats.demolab.com/?user=shivamwaghmare123&theme=tokyonight&hide_border=true" width="65%" />
-
-</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivamwaghmare123&layout=compact&theme=tokyonight)
 
 ## 🌐 Connect With Me
 
