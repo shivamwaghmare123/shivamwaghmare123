@@ -1,4 +1,4 @@
-# 💫 About Me:
+💫 About Me:
 # Hi, I'm Shivam 👋<br><br>Python Developer & Web Developer passionate about building useful projects and learning by doing.<br><br>🔭 I’m working on Python and web development projects.<br>🤝 I’m looking to collaborate on beginner-friendly Python and web projects.<br>🌱 I’m learning more about Django and modern web development.<br>💬 Ask me about Python, Django, HTML, CSS, JavaScript, and Bootstrap.<br>-🚀 Check out my [projects](https://github.com/shivamwaghmare123?tab=repositories), including task management apps, a college website, and my portfolio.
 
 
