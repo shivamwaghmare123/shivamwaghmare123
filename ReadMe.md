@@ -65,14 +65,6 @@ Explore more projects in my repositories.
 
 ---
 
-
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shivamwaghmare123&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shivamwaghmare123&layout=compact&theme=tokyonight)
-
 ## 🌐 Connect With Me
 
 - 💼 **Portfolio:** [Visit My Portfolio](https://shivamwaghmare.pythonanywhere.com/)
